@@ -1,0 +1,6 @@
+{
+  "name": "Warm Embrace",
+  "description": "Please Gussa Mat Ho Yaar — an interactive pastel apology card for your bestie with music, sound effects, peace-offering vouchers, and confetti celebration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

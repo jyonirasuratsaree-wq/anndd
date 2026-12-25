@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Please Gussa Mat Ho Yaar 🥺❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-surface": "#342f31",
+            "on-tertiary-fixed": "#281719",
+            "inverse-on-surface": "#f8eef0",
+            "on-secondary": "#ffffff",
+            "error-container": "#ffdad6",
+            "tertiary-fixed": "#fbdbde",
+            "surface-container-highest": "#eae0e2",
+            "secondary": "#6d5483",
+            "secondary-fixed": "#f0dbff",
+            "surface": "#fff8f8",
+            "on-primary-fixed-variant": "#6b3743",
+            "on-primary-container": "#7b4551",
+            "primary-fixed-dim": "#fbb3c1",
+            "on-surface": "#1f1a1c",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-dim": "#e1d8da",
+            "surface-container-high": "#efe6e8",
+            "primary-container": "#ffb7c5",
+            "on-tertiary": "#ffffff",
+            "surface-container-low": "#fbf1f3",
+            "on-surface-variant": "#514345",
+            "surface-tint": "#864e5a",
+            "inverse-primary": "#fbb3c1",
+            "on-secondary-fixed-variant": "#543d6a",
+            "on-tertiary-container": "#664f52",
+            "primary-fixed": "#ffd9df",
+            "surface-variant": "#eae0e2",
+            "primary": "#864e5a",
+            "on-tertiary-fixed-variant": "#574144",
+            "outline": "#837375",
+            "on-secondary-container": "#68507e",
+            "on-background": "#1f1a1c",
+            "on-secondary-fixed": "#27103c",
+            "outline-variant": "#d6c2c4",
+            "surface-bright": "#fff8f8",
+            "background": "#fff8f8",
+            "tertiary-container": "#e2c3c6",
+            "surface-container": "#f5ebed",
+            "on-error-container": "#93000a",
+            "tertiary": "#70585b",
+            "secondary-fixed-dim": "#d9bbf1",
+            "on-primary-fixed": "#360c19",
+            "on-error": "#ffffff",
+            "tertiary-fixed-dim": "#debfc2",
+            "secondary-container": "#e4c6fd",
+            "on-primary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "1.5rem",
+            "xl": "2rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.75rem",
+            "space-xs": "0.375rem",
+            "gutter": "1rem",
+            "space-md": "1.25rem",
+            "space-xl": "2rem",
+            "space-lg": "1.5rem",
+            "margin": "1rem"
+          },
+          "fontFamily": {
+            "label-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-xl": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(2deg); }
+    }
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 0 20px rgba(255, 183, 197, 0.5); }
+      50% { box-shadow: 0 0 35px rgba(228, 198, 253, 0.8); }
+    }
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+    .glow-card {
+      animation: pulse-glow 3s infinite;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: linear-gradient(135deg, #ffd9df 0%, #f0dbff 50%, #fff8f8 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface flex flex-col min-h-screen relative selection:bg-primary-container selection:text-on-primary-container">
+<!-- Floating Background Elements -->
+<div class="absolute inset-0 overflow-hidden pointer-events-none z-0">
+<div class="absolute top-6 left-6 text-2xl animate-float opacity-70">💖</div>
+<div class="absolute top-1/4 right-8 text-3xl animate-float opacity-60" style="animation-delay: 1s;">✨</div>
+<div class="absolute bottom-32 left-8 text-2xl animate-float opacity-50" style="animation-delay: 2s;">🧸</div>
+<div class="absolute top-1/2 right-6 text-xl animate-float opacity-60" style="animation-delay: 1.5s;">🌸</div>
+</div>
+<!-- Mobile Device Frame Container (~390px optimized) -->
+<div class="w-full max-w-[430px] mx-auto min-h-screen flex flex-col bg-background shadow-2xl relative overflow-hidden">
+<!-- TopAppBar -->
+<header class="w-full bg-surface/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
+<div class="px-4 h-14 flex justify-between items-center">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-headline-sm font-bold text-primary text-sm">Warm Embrace</span>
+</div>
+<div class="flex items-center gap-2">
+<!-- Floating Music Toggle Button -->
+<button class="flex items-center gap-1.5 bg-primary-container/70 active:scale-95 text-on-primary-container px-2.5 py-1.5 rounded-full font-label-md transition-all duration-200 shadow-sm border border-primary/20 cursor-pointer text-xs" id="music-toggle-btn" onclick="toggleBGM()">
+<span class="material-symbols-outlined text-base" id="music-icon">music_note</span>
+<span class="font-semibold text-[11px]" id="music-text">Play BGM</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col px-4 py-6 relative z-10">
+<div class="w-full bg-surface/90 backdrop-blur-xl rounded-2xl p-5 shadow-lg glow-card border border-outline-variant/30 text-center transition-all duration-300">
+<!-- Normal State View -->
+<div id="main-content-view">
+<!-- Hero / Opening Screen -->
+<div class="mb-6">
+<div class="w-24 h-24 mx-auto mb-4 bg-primary-container/40 rounded-full flex items-center justify-center shadow-inner animate-float border-2 border-primary/20">
+<span class="text-5xl">🧸</span>
+</div>
+<span class="inline-block bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-semibold mb-2">Hey Bestie! 🥺❤️</span>
+<h1 class="font-headline-md text-xl font-extrabold text-on-surface mb-1">Please Gussa Mat Ho Yaar 🥺❤️</h1>
+<p class="text-sm text-on-surface-variant font-medium">Mujhse naraz ho kya?</p>
+</div>
+<!-- Emotional Appeal Section -->
+<div class="bg-surface-container-low/90 backdrop-blur-sm rounded-xl p-4 mb-4 border border-outline-variant/20 text-left">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-2xl mt-0.5 shrink-0" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<p class="text-xs text-on-surface leading-relaxed font-medium">
+              Yaar, tu meri life ki bahut special friend hai. Tujhe hurt karna mera intention kabhi nahi tha. Please maan ja na! 🥺
+            </p>
+</div>
+</div>
+<!-- Funny Section -->
+<div class="bg-secondary-container/30 backdrop-blur-sm rounded-xl p-3.5 mb-5 border border-secondary/20 flex items-center gap-3 text-left">
+<span class="text-2xl shrink-0">🤭</span>
+<p class="text-xs text-on-secondary-container font-medium leading-snug">
+            Itna gussa health ke liye achha nahi hai 😂 (aur meri sanity ke liye bhi!)
+          </p>
+</div>
+<!-- Sweet Bribe & Gift Voucher Box Section -->
+<div class="bg-primary-container/20 backdrop-blur-sm rounded-xl p-4 mb-6 border border-primary/30 text-left">
+<div class="flex items-center gap-1.5 mb-2">
+<span class="text-lg">🎁</span>
+<h3 class="text-xs font-bold text-primary">Special Bribe &amp; Hugs Voucher 🍫✨</h3>
+</div>
+<p class="text-[11px] text-on-surface-variant mb-3">Tap each gift box to claim peace offerings! 👇</p>
+<div class="grid grid-cols-2 gap-2.5">
+<!-- Voucher 1 -->
+<div class="voucher-card bg-surface border border-primary/30 rounded-xl p-3 text-center cursor-pointer active:scale-95 transition-all duration-200 shadow-sm relative overflow-hidden" onclick="claimVoucher(this)">
+<div class="voucher-front">
+<span class="text-2xl block mb-1">🍫</span>
+<span class="text-xs text-on-surface font-semibold block leading-tight">Cadbury &amp; Ferrero</span>
+<span class="text-[10px] text-primary mt-1 block">Tap to open</span>
+</div>
+<div class="voucher-claimed hidden absolute inset-0 bg-primary text-on-primary flex flex-col items-center justify-center p-1">
+<span class="text-xl mb-0.5">🥰</span>
+<span class="text-[11px] font-bold">Claimed!</span>
+<span class="text-[9px] opacity-90">1x Chocolates</span>
+</div>
+</div>
+<!-- Voucher 2 -->
+<div class="voucher-card bg-surface border border-primary/30 rounded-xl p-3 text-center cursor-pointer active:scale-95 transition-all duration-200 shadow-sm relative overflow-hidden" onclick="claimVoucher(this)">
+<div class="voucher-front">
+<span class="text-2xl block mb-1">☕</span>
+<span class="text-xs text-on-surface font-semibold block leading-tight">Chai &amp; Maggi Date</span>
+<span class="text-[10px] text-primary mt-1 block">Tap to open</span>
+</div>
+<div class="voucher-claimed hidden absolute inset-0 bg-primary text-on-primary flex flex-col items-center justify-center p-1">
+<span class="text-xl mb-0.5">🥳</span>
+<span class="text-[11px] font-bold">Claimed!</span>
+<span class="text-[9px] opacity-90">Date On Me!</span>
+</div>
+</div>
+<!-- Voucher 3 -->
+<div class="voucher-card bg-surface border border-primary/30 rounded-xl p-3 text-center cursor-pointer active:scale-95 transition-all duration-200 shadow-sm relative overflow-hidden" onclick="claimVoucher(this)">
+<div class="voucher-front">
+<span class="text-2xl block mb-1">🎟️</span>
+<span class="text-xs text-on-surface font-semibold block leading-tight">Sorry Pass</span>
+<span class="text-[10px] text-primary mt-1 block">Tap to open</span>
+</div>
+<div class="voucher-claimed hidden absolute inset-0 bg-primary text-on-primary flex flex-col items-center justify-center p-1">
+<span class="text-xl mb-0.5">❤️</span>
+<span class="text-[11px] font-bold">Claimed!</span>
+<span class="text-[9px] opacity-90">Forgiven!</span>
+</div>
+</div>
+<!-- Voucher 4 -->
+<div class="voucher-card bg-surface border border-primary/30 rounded-xl p-3 text-center cursor-pointer active:scale-95 transition-all duration-200 shadow-sm relative overflow-hidden" onclick="claimVoucher(this)">
+<div class="voucher-front">
+<span class="text-2xl block mb-1">🌸</span>
+<span class="text-xs text-on-surface font-semibold block leading-tight">Pamper Day</span>
+<span class="text-[10px] text-primary mt-1 block">Tap to open</span>
+</div>
+<div class="voucher-claimed hidden absolute inset-0 bg-primary text-on-primary flex flex-col items-center justify-center p-1">
+<span class="text-xl mb-0.5">✨</span>
+<span class="text-[11px] font-bold">Claimed!</span>
+<span class="text-[9px] opacity-90">Relaxation</span>
+</div>
+</div>
+<!-- Voucher 5 -->
+<div class="voucher-card bg-surface border border-primary/30 rounded-xl p-3 text-center cursor-pointer active:scale-95 transition-all duration-200 shadow-sm relative overflow-hidden" onclick="claimVoucher(this)">
+<div class="voucher-front">
+<span class="text-2xl block mb-1">🍿</span>
+<span class="text-xs text-on-surface font-semibold block leading-tight">Movie Night</span>
+<span class="text-[10px] text-primary mt-1 block">Tap to open</span>
+</div>
+<div class="voucher-claimed hidden absolute inset-0 bg-primary text-on-primary flex flex-col items-center justify-center p-1">
+<span class="text-xl mb-0.5">🎬</span>
+<span class="text-[11px] font-bold">Claimed!</span>
+<span class="text-[9px] opacity-90">Popcorn Pick</span>
+</div>
+</div>
+<!-- Voucher 6 -->
+<div class="voucher-card bg-surface border border-primary/30 rounded-xl p-3 text-center cursor-pointer active:scale-95 transition-all duration-200 shadow-sm relative overflow-hidden" onclick="claimVoucher(this)">
+<div class="voucher-front">
+<span class="text-2xl block mb-1">🍕</span>
+<span class="text-xs text-on-surface font-semibold block leading-tight">Pizza Treat</span>
+<span class="text-[10px] text-primary mt-1 block">Tap to open</span>
+</div>
+<div class="voucher-claimed hidden absolute inset-0 bg-primary text-on-primary flex flex-col items-center justify-center p-1">
+<span class="text-xl mb-0.5">😋</span>
+<span class="text-[11px] font-bold">Claimed!</span>
+<span class="text-[9px] opacity-90">Cheesy Goodness</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Dynamic Encouragement Text for No Button -->
+<div class="min-h-[28px] mb-3 text-primary text-xs font-bold transition-all duration-300 px-2" id="dynamic-message-container"></div>
+<!-- Interactive Decision Section -->
+<div class="flex flex-col gap-2.5">
+<button class="w-full py-3.5 bg-gradient-to-r from-primary to-secondary text-on-primary rounded-full text-sm font-bold shadow-md hover:shadow-lg active:scale-95 transition-all duration-200 cursor-pointer" id="yes-btn">
+            Thik Hai, Maaf Kiya ❤️
+          </button>
+<button class="w-full py-3.5 bg-surface-container-high text-on-surface rounded-full text-sm font-semibold active:scale-95 transition-all duration-200 cursor-pointer" id="no-btn">
+            Nahi, Abhi Bhi Gussa Hu 😤
+          </button>
+</div>
+</div>
+<!-- Celebration Success State (Hidden by default) -->
+<div class="hidden py-6" id="celebration-view">
+<div class="w-28 h-28 mx-auto mb-4 bg-primary-container rounded-full flex items-center justify-center animate-bounce shadow-md">
+<span class="text-5xl">🥳</span>
+</div>
+<h2 class="font-headline-sm text-lg font-bold text-primary mb-2">YAYYYY! MERI BESTIE MAAN GAYI! 🥳❤️</h2>
+<p class="text-xs text-on-surface max-w-xs mx-auto mb-6 leading-relaxed">
+          Ladai kitni bhi ho jaaye, teri friendship mere liye hamesha special rahegi.
+        </p>
+<button class="px-6 py-2.5 bg-surface-container-high text-on-surface rounded-full text-xs font-semibold hover:bg-surface-variant transition-all duration-200 cursor-pointer shadow-sm" id="reset-btn">
+          Send Again With Extra Love 💌
+        </button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-low border-t border-outline-variant/30 py-3 mt-auto text-center">
+<div class="px-4">
+<p class="text-[11px] text-on-surface-variant font-medium">Made with warmth and gentle sunshine for you.</p>
+</div>
+</footer>
+</div>
+<!-- Confetti Canvas -->
+<canvas class="fixed inset-0 pointer-events-none z-50 hidden" id="confetti-canvas"></canvas>
+<!-- Interactivity Script -->
+<script>
+    const funnyMessages = [
+      "Areyyy bestie, itni bhi kya narazgi! 😭",
+      "Ek smile toh kar de please 🥺",
+      "Soch lo baad mein chocolate bribe cancel ho jayegi! 🍫",
+      "Itna attitude? Par pyaar bhi toh utna hi hai! 🥰",
+      "Man ja na warna main rone lag jaunga! 💧",
+      "Tumhari kasam abse tang nahi karunga! (shayad) 🤥"
+    ];
+
+    let messageIndex = 0;
+    let noClickCount = 0;
+
+    const noBtn = document.getElementById('no-btn');
+    const yesBtn = document.getElementById('yes-btn');
+    const dynamicMsg = document.getElementById('dynamic-message-container');
+    const mainView = document.getElementById('main-content-view');
+    const celebrationView = document.getElementById('celebration-view');
+    const resetBtn = document.getElementById('reset-btn');
+    const confettiCanvas = document.getElementById('confetti-canvas');
+
+    let audioCtx = null;
+    let isPlayingBGM = false;
+    let bgmInterval = null;
+
+    function initAudioContext() {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+    }
+
+    function playPopSound(freq = 587.33, type = 'sine', duration = 0.15) {
+      try {
+        initAudioContext();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(freq * 1.5, audioCtx.currentTime + duration);
+        
+        gain.gain.setValueAtTime(0.15, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+        
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch(e) {}
+    }
+
+    function playChimeChord() {
+      try {
+        initAudioContext();
+        [523.25, 659.25, 783.99, 1046.50].forEach((f, idx) => {
+          setTimeout(() => playPopSound(f, 'triangle', 0.3), idx * 80);
+        });
+      } catch(e) {}
+    }
+
+    const chordProgression = [
+      [261.63, 329.63, 392.00],
+      [220.00, 261.63, 329.63],
+      [174.61, 220.00, 261.63],
+      [196.00, 246.94, 293.66]
+    ];
+    let chordIdx = 0;
+
+    function playBGMStep() {
+      if (!isPlayingBGM) return;
+      try {
+        initAudioContext();
+        const chord = chordProgression[chordIdx % chordProgression.length];
+        chord.forEach((freq) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+          
+          gain.gain.setValueAtTime(0.03, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.8);
+          
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          
+          osc.start();
+          osc.stop(audioCtx.currentTime + 1.8);
+        });
+        chordIdx++;
+      } catch(e) {}
+    }
+
+    function toggleBGM() {
+      const musicIcon = document.getElementById('music-icon');
+      const musicText = document.getElementById('music-text');
+      isPlayingBGM = !isPlayingBGM;
+
+      if (isPlayingBGM) {
+        initAudioContext();
+        musicIcon.textContent = 'pause_circle';
+        musicText.textContent = 'Pause BGM';
+        playBGMStep();
+        bgmInterval = setInterval(playBGMStep, 2000);
+      } else {
+        musicIcon.textContent = 'music_note';
+        musicText.textContent = 'Play BGM';
+        clearInterval(bgmInterval);
+      }
+      playPopSound(880, 'sine', 0.2);
+    }
+
+    function claimVoucher(element) {
+      playChimeChord();
+      const front = element.querySelector('.voucher-front');
+      const claimed = element.querySelector('.voucher-claimed');
+      if (claimed.classList.contains('hidden')) {
+        front.classList.add('hidden');
+        claimed.classList.remove('hidden');
+        claimed.classList.add('animate-pulse');
+      }
+    }
+
+    noBtn.addEventListener('click', () => {
+      playPopSound(330, 'sawtooth', 0.2);
+      dynamicMsg.textContent = funnyMessages[messageIndex];
+      messageIndex = (messageIndex + 1) % funnyMessages.length;
+      noClickCount++;
+
+      const currentNoScale = Math.max(0.7, 1 - (noClickCount * 0.04));
+      const currentYesScale = 1 + (noClickCount * 0.05);
+
+      noBtn.style.transform = `scale(${currentNoScale})`;
+      yesBtn.style.transform = `scale(${currentYesScale})`;
+    });
+
+    yesBtn.addEventListener('click', () => {
+      playChimeChord();
+      mainView.classList.add('hidden');
+      celebrationView.classList.remove('hidden');
+      confettiCanvas.classList.remove('hidden');
+      startConfetti();
+    });
+
+    resetBtn.addEventListener('click', () => {
+      playPopSound(440, 'sine', 0.2);
+      celebrationView.classList.add('hidden');
+      mainView.classList.remove('hidden');
+      confettiCanvas.classList.add('hidden');
+      dynamicMsg.textContent = '';
+      noClickCount = 0;
+      noBtn.style.transform = 'scale(1)';
+      yesBtn.style.transform = 'scale(1)';
+      
+      document.querySelectorAll('.voucher-card').forEach(card => {
+        card.querySelector('.voucher-front').classList.remove('hidden');
+        card.querySelector('.voucher-claimed').classList.add('hidden');
+      });
+
+      stopConfetti();
+    });
+
+    let confettiAnimationId;
+    function startConfetti() {
+      const ctx = confettiCanvas.getContext('2d');
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+
+      const particles = [];
+      const colors = ['#864e5a', '#ffb7c5', '#6d5483', '#e4c6fd', '#ffd9df'];
+
+      for (let i = 0; i < 100; i++) {
+        particles.push({
+          x: Math.random() * confettiCanvas.width,
+          y: Math.random() * confettiCanvas.height - confettiCanvas.height,
+          r: Math.random() * 5 + 3,
+          dx: Math.random() * 3 - 1.5,
+          dy: Math.random() * 3 + 2,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          tilt: Math.random() * 10 - 10
+        });
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+        particles.forEach((p) => {
+          ctx.beginPath();
+          ctx.lineWidth = p.r;
+          ctx.strokeStyle = p.color;
+          ctx.moveTo(p.x + p.tilt + p.r / 2, p.y);
+          ctx.lineTo(p.x + p.tilt, p.y + p.tilt + p.r / 2);
+          ctx.stroke();
+
+          p.x += p.dx;
+          p.y += p.dy;
+          p.tilt += 0.1;
+
+          if (p.y > confettiCanvas.height) {
+            p.y = -20;
+            p.x = Math.random() * confettiCanvas.width;
+          }
+        });
+        confettiAnimationId = requestAnimationFrame(draw);
+      }
+      draw();
+    }
+
+    function stopConfetti() {
+      cancelAnimationFrame(confettiAnimationId);
+      const ctx = confettiCanvas.getContext('2d');
+      ctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+    }
+
+    window.addEventListener('resize', () => {
+      if (confettiCanvas) {
+        confettiCanvas.width = window.innerWidth;
+        confettiCanvas.height = window.innerHeight;
+      }
+    });
+  </script>
+</body></html>
